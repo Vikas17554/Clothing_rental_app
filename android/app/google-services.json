@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "701491757967",
+    "project_id": "rentfit-3ae64",
+    "storage_bucket": "rentfit-3ae64.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:701491757967:android:8c27f5b5f84fc6631c41fa",
+        "android_client_info": {
+          "package_name": "com.example.myrentapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1pqnW5iIZIF2FVIYi9eMZfiOB-CAwtbQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
